@@ -119,6 +119,7 @@ public class BoardController {
 		System.out.println("=====> Controller getBoardList : ...");
 		model.addAttribute("li", service.getBoardList());
 		//WEB-INF - view - 밑에 동일한 이름으로 찾음
+                //return을 .do로 가고자 하는 경우 redirect:으로 해야 함
 		return "getBoardList";
 	}
 }
