@@ -52,6 +52,40 @@ mybatis.mapper-locations=classpath:mappers/**/*.xml
 spring.servlet.multipart.enabled=true
 spring.servlet.multipart.max-file-size=20MB
 
+*pom.xml dependencies 바로 위에 추가
+	<!-- JSTL 의존성 추가 (1)  -->
+	    <dependency>
+	       <groupId>javax.servlet</groupId>
+	       <artifactId>jstl</artifactId>
+	       <version>1.2</version>
+	    </dependency>
+	    
+	    <!-- JSP 컴파일을 위한 라이브러리 추가  (2) -->
+	    <dependency>
+	       <groupId>org.apache.tomcat.embed</groupId>
+	       <artifactId>tomcat-embed-jasper</artifactId>
+	    </dependency>
 
+*application.properties 에서 mybatis 기존 설정파일 대체
+ mybatis.mapper-locations=classpath:mappers/**/*.xml
 
+*Help - Eclipse Marketplace - Eclipse Enterprise Java and Web Developer 3.31 설치
 
+*Mybatis의 xml 위치는 classpath(src/main/resources)의 mappers/board-mapper.xml (-> application.properties에서 지정됨)
+
+*시작은 com.rubypaper -> JungboApplication.java 우측클릭 -> Run As -> Spring Boot App 실행
+package com.rubypaper;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class JungboApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(JungboApplication.class, args);
+	}
+
+}
+
+*com.rubypaper.board 의 BoardDaoImpl.java 가 없어짐
