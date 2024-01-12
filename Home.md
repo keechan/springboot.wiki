@@ -1,13 +1,12 @@
-*다운로드URL : https://spring.io/tools/
+*SPRING BOOT 다운로드URL 
+-> https://spring.io/tools/
 
-*Spring는 war로 무조건 배포였지만,
-
-*Spring boot은 jar과 war도 가능함
+*jar와 war
+ Spring는 war로 무조건 배포였지만,
+ Spring boot은 jar과 war도 가능함
  war 는 파일다운로드 기능이 있어야 하는 기능이 있는 경우 jar사용 불가
 
--------
 *프로젝트 만들기
-
 Type : Gradle(문장으로 설정), Maven(pom.xml)
 Packaging : war
 Create new Spring Starter Project
@@ -66,14 +65,18 @@ spring.servlet.multipart.max-file-size=20MB
 	       <artifactId>tomcat-embed-jasper</artifactId>
 	    </dependency>
 
-*application.properties 에서 mybatis 기존 설정파일 대체
+*application.properties 
+ mybatis 기존 설정파일 대체
  mybatis.mapper-locations=classpath:mappers/**/*.xml
 
-*Help - Eclipse Marketplace - Eclipse Enterprise Java and Web Developer 3.31 설치
+*Eclipse Marketplace
+ Help - Eclipse Marketplace - Eclipse Enterprise Java and Web Developer 3.31 설치
 
-*Mybatis의 xml 위치는 classpath(src/main/resources)의 mappers/board-mapper.xml (-> application.properties에서 지정됨)
+*Mybatis의 xml 위치
+ classpath(src/main/resources)의 mappers/board-mapper.xml (-> application.properties에서 지정됨)
 
 *시작은 com.rubypaper -> JungboApplication.java 우측클릭 -> Run As -> Spring Boot App 실행
+
 package com.rubypaper;
 
 import org.springframework.boot.SpringApplication;
